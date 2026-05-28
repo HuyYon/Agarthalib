@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Agarthalib:jar">
+    <output-path>$PROJECT_DIR$/out/</output-path>
+    <root id="archive" name="Agarthalib-1.0.0-SNAPSHOT.jar">
+      <element id="module-output" name="Agarthalib" />
+    </root>
+  </artifact>
+</component>
